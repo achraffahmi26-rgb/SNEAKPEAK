@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakPeak</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <script src="https://kit.fontawesome.com/c385985117.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <a href="index.html"><h1>SNEAK<span>PEAK</span></h1></a>
+            </div>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html">Men</a></li>
+                <li><a href="index.html">Women</a></li>
+                 <li><a href="collection.html">Collection</a></li> 
+                <li><a href="contactus.html">Contact us</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            
+                <li class="search-input">
+                    <input type="text" placeholder="Search"/>
+                    <i class="fas fa-search"></i>
+                </li>
+            </ul>
+        </header>
+
+        <h3 class="section-title">Cart</h3>
+
+        <!-- Cart -->
+        <section class="shopping-cart">
+            <!-- Title -->
+            <div class="cart-items">
+                <div class="item">
+                    <b>Photo</b>
+                    <b>Product</b>
+                    <b>Quantity</b>
+                    <b></b>
+                </div>
+                <div class="item">
+                    <div class="image">
+                        <img src="images/product-3.png" alt="Product 1">
+                    </div>
+                    <div class="description">
+                        <span>Product 1</span>
+                        <span>Description of Product 1</span>
+                        <span>$99.99</span>
+                    </div>
+                    <div class="quantity">
+                        <button class="minus-btn" type="button">&#8722;</button>
+                        <input type="text" name="quantity" value="0">
+                        <button class="plus-btn" type="button">&#43;</button>
+                        
+                    </div>
+                    <a href="cart.html"><button class="remove-btn" type="button">
+                        <i class="fa fa-trash"></i> 
+                    </button></a>
+                </div>
+                <div class="item">
+                    <div class="image">
+                        <img src="images/product-3.png" alt="Product 1">
+                    </div>
+                    <div class="description">
+                        <span>Product 1</span>
+                        <span>Description of Product 1</span>
+                        <span>$99.99</span>
+                    </div>
+                    <div class="quantity">
+                        <button class="minus-btn" type="button">&#8722;</button>
+                        <input type="text" name="quantity" value="0">
+                        <button class="plus-btn" type="button">&#43;</button>
+                        
+                    </div>
+                    <a href="cart.html"><button class="remove-btn" type="button">
+                        <i class="fa fa-trash"></i> 
+                    </button></a>
+                </div>
+                <div class="item">
+                    <div class="image">
+                        <img src="images/product-2.png" alt="Product 1">
+                    </div>
+                    <div class="description">
+                        <span>Product 1</span>
+                        <span>Description of Product 1</span>
+                        <span>$99.99</span>
+                    </div>
+                    <div class="quantity">
+                        <button class="minus-btn" type="button">&#8722;</button>
+                        <input type="text" name="quantity" value="0">
+                        <button class="plus-btn" type="button">&#43;</button>
+                        
+                    </div>
+                    <a href="cart.html"><button class="remove-btn" type="button">
+                        <i class="fa fa-trash"></i> 
+                    </button></a>
+                </div>
+                <div class="item">
+                    <div class="image">
+                        <img src="images/product-2.png" alt="Product 1">
+                    </div>
+                    <div class="description">
+                        <span>Product 1</span>
+                        <span>Description of Product 1</span>
+                        <span>$99.99</span>
+                    </div>
+                    <div class="quantity">
+                        <button class="minus-btn" type="button">&#8722;</button>
+                        <input type="text" name="quantity" value="0">
+                        <button class="plus-btn" type="button">&#43;</button>
+                        
+                    </div>
+                    <a href="cart.html"><button class="remove-btn" type="button">
+                        <i class="fa fa-trash"></i> 
+                    </button></a>
+                </div>  
+            </div>    
+            <div class="cart-footer">
+                <div class="total">
+                    <h3>Total <span>4200.00 $</span></h3>
+                    <div class="checkout">
+                        <button class="checkout-btn">Passer la commande</button>
+                        <button class="cancel-btn">Annuler</button>
+                    </div>
+                </div>
+            </div>       
+        </section>
+        <!-- Footer -->
+        <footer>
+            <div class="row">
+                <div class="logo">
+                    <a href="index.html"><h1>SNEAK<span>PEAK</span></h1></a>
+                </div>
+                <ul class="nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html">Men</a></li>
+                    <li><a href="index.html">Women</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="contactus.html">Contact us</a></li>
+                </ul>
+                <ul class="social-links">
+                    <li><i class="fab fa-facebook-f"></i></li>
+                    <li><i class="fab fa-instagram"></i></li>
+                    <li><i class="fab fa-twitter"></i></li>
+                </ul>
+            </div>
+            <hr />
+            <div class="search-input">
+                <input type="text" placeholder="Search"/>
+                <i class="fas fa-search"></i>
+            </div>
+            <hr />
+            <h5>Designed by A.FAHMI &copy; 2024</h5>
+        </footer>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>  

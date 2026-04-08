@@ -1,0 +1,483 @@
+body{
+    margin: 0;
+    padding: 0 10%;
+    background-color: #191923;
+    color: aliceblue;
+    font-family: sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+  }
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+li{
+    list-style: none;
+}
+h1,h2,h3,h4,h5,h6{
+    margin: 0;
+    cursor: pointer;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav li{
+    display: inline-block;
+    padding: 0 10px;
+}
+.logo{
+    text-transform: uppercase;
+}
+.logo span{
+    color: #02927c;
+}
+
+.search-input {
+    display: flex;
+    align-items: center;
+    background-color: #222231;
+    border-radius: 20px;
+    padding: 0 15px;
+}
+
+.search-input input {
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    color: #fff;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    border: 2px solid #222231;
+}
+
+.search-input input:focus {
+    background-color: #222231;
+}
+/** SLIDESHOW **/
+
+#slideshow {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+#slideshow h3{
+    color:  #02927c;
+    margin: 10px;
+    margin-left: 200px;
+    font-style: italic;
+
+}
+#slideshow h1 {
+    color: #ffffff; 
+    font-size: 24px; 
+    font-style: italic;
+    font-size: 34px;
+}    
+#slideshow h1 span {
+color: #db4500; 
+font-size: 30px; 
+margin-top: 20px;
+font-style: italic;
+}
+#slideshow p {
+color: gray;
+font-size: 18px; 
+text-decoration: double;
+flex-direction: row;
+flex: 30%;
+margin-top: 20px;
+}
+.my-button {
+    background-color: #02927c; 
+    color: #fff; 
+    border: none; 
+    padding: 10px 20px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    font-size: 16px;
+    margin-top:20px ;
+}
+.my-button:hover {
+    background-color: #313d3b; 
+}
+.section-title{
+    font-size: 20px;
+    margin-bottom:40px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 35px;
+}
+.boite,p{
+    font-size: 12px;
+}
+#slideshow img{
+    height: 350px !important;
+}
+
+#slideshow li{
+    background-color: #222231;
+    padding: 10px 40px;
+    margin-bottom: 5px;
+}
+
+#slideshow li img{
+    height: 50px !important;
+}
+
+.row{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.col-6{
+    flex: 1;
+}
+
+.mr-6{
+  margin-right: 10px;
+}
+
+.bg-gray{
+    background-color: #222231;
+}
+
+.card{
+    padding: 20px 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#collection ul {
+    display: flex;
+}
+
+#collection ul li{
+    background-color: #222231;
+    padding: 20px;
+}
+
+.product{
+    background-color: #222231;
+    padding: 20px 0 0 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product button{
+    width: 100%;
+}
+#mens h1{
+    text-align: center;
+    font-size: 54px;
+}
+#mens ul {
+    display: flex;
+    margin-top: 20px;
+}
+#mens p{
+
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;  
+}
+
+#mens li{
+    background-color: #222231;
+    padding: 10px 40px;
+    margin-bottom: 5px;
+    border-radius: 10%;
+    margin-right: 20px;
+}
+
+#mens li img{
+    height: 80px !important;
+}
+#mens .my-button{
+    background-color: #02927c; 
+    color: #fff; 
+    border: none; 
+    padding: 10px 10px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    font-size: 15px;
+    margin-left: 90%;
+    margin-bottom: 0;
+
+}
+#mens .my-button:hover {
+    background-color: #313d3b; 
+    
+}
+
+#Womens h1{
+    text-align: center;
+    font-size: 54px;
+}
+#Womens ul {
+    display: flex;
+    margin-top: 20px;
+}
+#Womens p{
+
+        display: block;
+        font-size: 1.17em;
+        margin-block-start: 1em;
+        margin-block-end: 1em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        font-weight: bold;  
+}
+
+#Womens li{
+    background-color: #222231;
+    padding: 10px 40px;
+    margin-bottom: 5px;
+    border-radius: 10%;
+    margin-right: 20px;
+}
+
+#Womens li img{
+    height: 80px !important;
+}
+#Womens .my-button{
+    background-color: #02927c; 
+    color: #fff; 
+    border: none; 
+    padding: 10px 10px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    font-size: 15px;
+    margin-left: 90%;
+    margin-bottom: 0;
+
+}
+#Womens .my-button:hover {
+    background-color: #313d3b; 
+    
+}
+#pub {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+#pub h3{
+    color:  #02927c;
+    margin: 10px;
+    margin-left: 200px;
+    font-style: italic;
+
+}
+#pub h1 {
+    color: #ffffff; 
+    font-size: 24px; 
+    font-style: italic;
+    font-size: 34px;
+}    
+#pub h1 span {
+color: #db4500; 
+font-size: 30px; 
+margin-top: 20px;
+font-style: italic;
+}
+#pub p {
+color: gray;
+font-size: 15px; 
+text-decoration: double;
+flex-direction: row;
+flex: 30%;
+margin-top: 20px;
+}
+ #pub .my-button {
+    background-color: #02927c; 
+    color: #fff; 
+    border: none; 
+    padding: 10px 20px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    font-size: 16px;
+    margin-top:20px ;
+}
+#pub .my-button1 {
+    background-color: #19202000; 
+    color: #fff; 
+    border: none; 
+    padding: 10px 20px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    font-size: 16px;
+    margin-top:20px ;
+    font-size: 20px;
+}
+
+#pub img{
+    height: 300px ;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    margin-top: 100px;
+}
+
+footer.nav li a{
+    display: inline-block;
+    padding: 0 10px;
+    cursor: col-resize;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+
+footer.nav li i{
+    display: inline-block;
+    padding: 0 10px;
+    text-transform: uppercase;
+    margin-left: 100px;
+}
+footer.logo{
+    text-transform: uppercase;
+}
+footer.logo span{
+    color: #02927c;
+}
+footer input{
+    justify-content: center;
+}
+
+.social-links li{
+    display: inline-block;
+    cursor: pointer;
+}
+hr{ 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #222231 ;
+    border: 1px solid #222231 ;
+    background: #222231 ;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: none;
+    width: 80%;
+    border-radius: 20px 0 0 20px;
+    background-color: #222231;
+    color: white;
+}
+
+footer .search-input {
+    margin: 0 auto;
+    width: 200px;
+}
+.search-input-footer {
+    display: flex;
+    align-items: center;
+    background-color: #222231;
+    border-radius: 20px;
+    padding: 0 15px;
+    margin-top: 20px;
+
+}
+
+.search-input-footer input {
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    color: #fff;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+.search-input-footer input:focus {
+    background-color: #222231;
+}
+
+hr {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #222231;
+    border: 1px solid #222231;
+    background: #222231;
+}
+
+/****Collection style*****/
+
+.product-card {
+  box-shadow: 0 4px 8px 0 rgb(255 248 248 / 42%);
+  width: 24%;
+  text-align: center;
+  font-family: arial;
+  background: aliceblue;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.price {
+  color: grey;
+  font-size: 22px;
+}
+
+.product-card button {
+  border: none;
+  outline: 0;
+  padding: 10px;
+  color: white;
+  background-color: #4b8f7c;
+  text-align: center;
+  cursor: pointer;
+  width: 60%;
+  font-size: 15px;
+}
+
+.product-card button:hover {
+  opacity: 0.7;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.pagination a {
+  color: rgb(242, 242, 242);
+  float: left;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+.pagination a.active {
+  background-color: #4b8f7c;
+  color: white;
+}
+
+.pagination a:hover:not(.active) {background-color: #ddd;}
+
+.golist{
+  position: relative;
+}
+
+.golist a{
+  position: absolute;
+  bottom: -96px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #02927c;
+}
+
+.product-card img{
+  width: auto;
+  height: 172px;
+}
