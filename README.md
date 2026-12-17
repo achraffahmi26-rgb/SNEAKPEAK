@@ -1,101 +1,59 @@
-# SneakPeak - Sneaker E-commerce Website
+# SNEAKPEAK — Run The City
 
-A modern, responsive e-commerce website dedicated to sneakers and athletic footwear.
+A sneaker e-commerce storefront for Casablanca, rebuilt from scratch (v2):
+limited drops, runners and street icons, with a working cart and
+pay-on-delivery checkout.
 
-## 📋 Project Overview
+> Built by **Achraf Fahmi**. Front-end only — no backend, no build step.
 
-SneakPeak is a fully functional sneaker shopping website that showcases various collections for men and women, featuring a shopping cart system and contact functionality.
+## Screenshots
 
-## 🚀 Features
+_Captures of the site running locally._
 
-- **Responsive Design**: Fully responsive layout that works on all devices
-- **Product Catalog**: Browse collections for men and women
-- **Shopping Cart**: Add/remove items, adjust quantities
-- **Search Functionality**: Search for products
-- **Contact Form**: Get in touch with the team
-- **Modern UI**: Clean, modern design with smooth interactions
+| Home | Collection |
+| --- | --- |
+| ![Home](docs/screenshots/01-home.png) | ![Collection](docs/screenshots/02-collection.png) |
+| **Product** | **Cart** |
+| ![Product](docs/screenshots/03-product.png) | ![Cart](docs/screenshots/04-cart.png) |
+| **Contact** | **Mobile** |
+| ![Contact](docs/screenshots/05-contact.png) | ![Mobile](docs/screenshots/06-mobile.png) |
 
-## 📁 Project Structure
+## Features
 
+- **Home** — animated promo ticker, bold hero with live stats, category
+  tiles, lookbook gallery and perks section.
+- **Collection** — 12 products with photos, category filters
+  (Running / Street / Limited), live search and price sorting.
+- **Product page** — photo gallery with thumbnails, EU size picker (40–45).
+- **Cart** — quantities, item removal, totals in MAD, persisted in
+  `localStorage`, checkout with pay on delivery.
+- **Contact** — contact page with form feedback.
+- **Responsive** — dedicated mobile layout.
+
+## Tech
+
+Vanilla **HTML / CSS / JavaScript** — no framework and no build step.
+Single-page views with hash routing; identity in electric orange, volt
+and black (`style.css`).
+
+## Run
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
 ```
-sneakpeak/
-├── index.html          # Main homepage
-├── collection.html     # Product collection page
-├── cart.html          # Shopping cart page
-├── contactus.html     # Contact page
-├── cart.js            # Cart functionality
-├── css/
-│   ├── index.css      # Main stylesheet
-│   ├── cart.css       # Cart-specific styles
-│   └── contactus.css  # Contact page styles
-├── images/            # Product images and assets
-└── README.md          # This file
+
+Opening `index.html` directly in a browser also works.
+
+## Structure
+
+```text
+SNEAKPEAK-v2/
+├── index.html        # all views: home, collection, product, cart, contact
+├── style.css         # electric orange / volt / black identity
+├── app.js            # catalog, filters, product and cart logic
+├── images/           # 12 sneaker photos
+└── docs/screenshots/ # captures of the running site
 ```
 
-## 🛠️ Technologies Used
-
-- **HTML5**: Semantic markup and structure
-- **CSS3**: Modern styling with responsive design
-- **JavaScript**: Interactive functionality and cart management
-- **Font Awesome**: Icon library
-- **jQuery**: DOM manipulation and AJAX
-
-## 📱 Pages
-
-### Homepage (`index.html`)
-- Hero section with slideshow
-- Featured collections
-- Men's and women's sections
-- Promotional content
-- Navigation and footer
-
-### Collection Page (`collection.html`)
-- Full product catalog
-- Filter and search options
-- Product grid layout
-
-### Shopping Cart (`cart.html`)
-- Cart item management
-- Quantity adjustment
-- Price calculation
-- Checkout functionality
-
-### Contact Page (`contactus.html`)
-- Contact form
-- Company information
-- Social media links
-
-## 🎨 Design Features
-
-- **Color Scheme**: Modern black and white with aquamarine accents
-- **Typography**: Clean, readable fonts
-- **Layout**: Grid-based responsive design
-- **Interactive Elements**: Hover effects and smooth transitions
-- **Navigation**: Sticky header with cart icon
-
-## 📦 Installation
-
-1. Clone or download the project files
-2. Ensure all files are in the same directory structure
-3. Open `index.html` in a web browser
-
-No additional dependencies or build process required - it's a static website!
-
-## 🔧 Customization
-
-- **Styling**: Modify CSS files in the `css/` directory
-- **Products**: Update product information in HTML files
-- **Images**: Replace images in the `images/` directory
-- **Colors**: Adjust CSS variables for theme customization
-
-## 📄 License
-
-Designed by A. Fahmi © 2024
-
-## 🤝 Contributing
-
-Feel free to submit issues and enhancement requests to improve the website.
-
----
-
-**Note**: This is a frontend-only demonstration. For a production environment, you'll need to integrate with a backend payment system and database.
+_Product photos from Unsplash. Prices in MAD._

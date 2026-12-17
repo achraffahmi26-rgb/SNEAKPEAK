@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / caches / build output
+*.log
+.cache/
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment / secrets (never commit real values)
+.env
+.env.*
+!.env.example
+*.pem
+*.key

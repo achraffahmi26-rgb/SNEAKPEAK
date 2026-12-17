@@ -1,199 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SneakPeak</title>
-    <link rel="stylesheet" href="css/index.css">
-    <script src="https://kit.fontawesome.com/c385985117.js"></script>
-</head>
-<body>
-    <div id="app">
-        <!-- Header -->
-        <header>
-            <div class="logo">
-                <a href="index.html"><h1>SNEAK<span>PEAK</span></h1></a>
-            </div>
-            <ul class="nav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#mens">Men</a></li>
-                <li><a href="#Womens">Women</a></li>
-                 <li><a href="collection.html">Collection</a></li> 
-                <li><a href="contactus.html">Contact us</a></li>
-                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
-            
-                <li class="search-input">
-                    <input type="text" placeholder="Search"/>
-                    <i class="fas fa-search"></i>
-                </li>
-            </ul>
-        </header>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SNEAKPEAK — Run The City</title><meta name="description" content="SNEAKPEAK sneaker store — limited drops, runners, street icons.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="ticker"><span>FREE DELIVERY IN CASABLANCA OVER 800 MAD ✦ NEW DROP EVERY FRIDAY ✦ 30-DAY RETURNS ✦&nbsp;</span><span>FREE DELIVERY IN CASABLANCA OVER 800 MAD ✦ NEW DROP EVERY FRIDAY ✦ 30-DAY RETURNS ✦&nbsp;</span></div>
+<header><a class="logo" href="#home">SNEAK<span>PEAK</span></a>
+<nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#lookbook">Lookbook</a><a href="#contact">Contact</a></nav>
+<button class="cartbtn" onclick="go('cart')">Cart <b id="count">0</b></button></header>
 
-        <!-- Slideshow -->
-        <section id="slideshow">
-            <div class="">
-                <h3>SNEAKPEAK</h3>
-                <h1>THE ULTIMATE </h1>
-                <h1> <span>SNEAK</span> SHOE </h1>
-                <h1>PARADISE</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br/> Vel nobis quae voluptatem obcaecati.</p>
-                <button class="my-button">Buy</button>
-            </div>
-            <img src="images/product-1.png" />
-            <ul>
-                <li><img src="images/product-2.png" alt=""></li>
-                <li><img src="images/product-1.png" alt=""></li>
-                <li><img src="images/product-2.png" alt=""></li>
-                <li><img src="images/product-1.png" alt=""></li>
-            </ul>
-        </section>
+<main id="view-home" class="view">
+<section class="hero"><div class="hero-txt"><p class="tag">SS26 DROP — LIVE NOW</p><h1>RUN<br>THE <em>CITY.</em></h1>
+<p class="sub">Limited sneakers, real heat. Pick your pair before the drop sells out.</p>
+<div class="cta"><a class="btn" href="#collection">Shop the drop →</a><a class="btn ghost" href="#lookbook">Lookbook</a></div>
+<div class="stats"><div><b>12+</b><span>models</span></div><div><b>48h</b><span>delivery</span></div><div><b>4.9★</b><span>2,400 reviews</span></div></div></div>
+<div class="hero-img"><img src="images/shoe-4.jpg" alt="Red sneaker hero"><div class="badge">-30%<small>this week</small></div></div></section>
 
-        <!-- Our collection -->
-        <section id="collection">
-            <h1 class="section-title">Our collection</h1>
-            <div class="row">
-               <div class="col-6 mr-6 card bg-gray">
-                <div class="row">
-                    <div class="golist">
-                        <h2>BLACK FRIDAY <span style="color: aquamarine;">sales</span> </h2>
-                        <br />
-                        <h1>UP TO </h1>
-                        <h1>55 % OFF</h1>    
-                        <a href="collection.html" class="">Go To Collections <i class="fa fa-arrow-right"></i></a>                    
-                    </div>
-                    <img src="images/product-1.png" height="250px"/>
-                </div>
-               </div>
-               <div class="col-6">
-                <div class="card bg-gray">
-                    <div class="row">
-                        <div class="">
-                            <h3>SNEAKPEAK</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br/> Vel nobis quae voluptatem obcaecati.</p>
-                            <button class="my-button">Buy</button>
-                        </div>
-                        <img src="images/product-2.png" height="100px"/>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-6  mr-6">
-                        <div class="product">
-                            <h3>CAT SHOES</h3>
-                            <img src="images/product-1.png" height="100px"/>
-                            <button class="my-button">Buy</button>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <div class="product">
-                            <h3>CAT SHOES</h3>
-                            <img src="images/product-2.png" height="100px"/>
-                            <button class="my-button">Buy</button>
-                        </div>
-                    </div>
-                </div>
-               </div>
-            </div>
-        </section>
-        <!-- For mens -->
-        <section id="mens">
-            <h1 class="section-title">For men</h1>
+<section class="cats">
+<a href="#collection" data-cat="Running"><img src="images/shoe-1.jpg" alt="Running"><span>Running →</span></a>
+<a href="#collection" data-cat="Street"><img src="images/shoe-5.jpg" alt="Street"><span>Street →</span></a>
+<a href="#collection" data-cat="Limited"><img src="images/shoe-8.jpg" alt="Limited"><span>Limited →</span></a>
+</section>
 
-            <ul class="boites">
-                <li class="boite">
-                    <p>NIKE JORDAN 1</p>
-                    <img src="images/product-2.png" height="100px"/>
-                    <button class="my-button">Buy</button>  
-                </li>
-                <li class="boite">
-                    <p>NIKE JORDAN 2</p>
-                    <img src="images/product-1.png" height="100px"/>
-                    <button class="my-button">Buy</button>                 
-                </li>
-                <li class="boite">
-                    <p>NIKE JORDAN 3</p>
-                    <img src="images/product-2.png" height="100px"/>
-                    <button class="my-button">Buy</button>                 
+<section class="sec"><div class="sec-h"><h2>Trending now 🔥</h2><a href="#collection">See all →</a></div><div class="grid" id="trending"></div></section>
 
-                </li>
-                <li class="boite">
-                    <p>NIKE JORDAN 4</p>
-                    <img src="images/product-1.png" height="100px"/>
-                    <button class="my-button">Buy</button>                 
-                </li>
-              </ul>
-        </section>     
+<section class="banner"><img src="images/shoe-11.jpg" alt="Lookbook banner"><div><h2>STREET<br>IS THE<br>RUNWAY</h2><a class="btn" href="#lookbook">Explore lookbook</a></div></section>
 
-        <!-- Pub -->
-        <section id="pub">
-            <div class="">
-                <h3>SNEAKPEAK</h3>
-                <h1>THE ULTIMATE </h1>
-                <h1> <span>SNEAK</span> SHOE </h1>
-                <h1>PARADISE</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br/> Vel nobis quae voluptatem obcaecati.</p>
-                <button class="my-button">Buy</button>
+<section class="sec" id="lookbook"><div class="sec-h"><h2>Lookbook</h2></div><div class="look" id="look"></div></section>
 
-            </div>
-            <img src="images/product-2.png" />
-        </section>
-        <!-- For womens -->
-        <section id="Womens">
-            <h1 class="section-title">For women</h1>
+<section class="perks"><div>🚚<b>Fast delivery</b><span>Casablanca 24–48h</span></div><div>↩️<b>30-day returns</b><span>No questions asked</span></div><div>✅<b>100% authentic</b><span>Verified pairs only</span></div><div>💳<b>Pay on delivery</b><span>Cash or card</span></div></section>
+</main>
 
-            <ul class="boites">
-                <li class="boite">
-                    <p>NIKE JORDAN 1</p>
-                    <img src="images/product-1.png" height="100px"/>
-                    <button class="my-button">Buy</button>    
+<main id="view-collection" class="view hidden"><section class="sec"><h2 class="big">Collection</h2>
+<div class="filters"><button class="chip on" data-f="All">All</button><button class="chip" data-f="Running">Running</button><button class="chip" data-f="Street">Street</button><button class="chip" data-f="Limited">Limited</button>
+<input id="search" placeholder="Search sneakers…" oninput="renderCollection()"><select id="sort" onchange="renderCollection()"><option value="">Sort</option><option value="low">Price ↑</option><option value="high">Price ↓</option></select></div>
+<div class="grid" id="collection"></div><p id="empty" class="hidden">No sneakers found.</p></section></main>
 
+<main id="view-product" class="view hidden"><section class="product" id="product"></section></main>
 
-                </li>
-                <li class="boite">
-                    <p>NIKE JORDAN 2</p>
-                    <img src="images/product-2.png" height="100px"/>
-                    <button class="my-button">Buy</button>                 
-                </li>
-                <li class="boite">
-                    <p>NIKE JORDAN 3</p>
-                    <img src="images/product-1.png" height="100px"/>
-                    <button class="my-button">Buy</button>                 
+<main id="view-cart" class="view hidden"><section class="sec"><h2 class="big">Your cart</h2><div id="cart"></div></section></main>
 
-                </li>
-                <li class="boite">
-                    <p>NIKE JORDAN 4</p>
-                    <img src="images/product-2.png" height="100px"/>
-                    <button class="my-button">Buy</button>                 
+<main id="view-contact" class="view hidden"><section class="sec contact"><h2 class="big">Contact</h2>
+<div class="cgrid"><form onsubmit="event.preventDefault();this.innerHTML='<h3>✅ Message sent!</h3><p>We reply within 24h.</p>'">
+<input required placeholder="Your name"><input required type="email" placeholder="Email"><textarea required placeholder="Message…"></textarea><button class="btn">Send →</button></form>
+<div><img src="images/shoe-2.jpg" alt="Store"><p>📍 Casablanca, Morocco<br>📞 +212 6 00 00 00 00<br>✉️ hello@sneakpeak.ma<br>🕐 Mon–Sat 10:00–20:00</p></div></div></section></main>
 
-                </li>
-              </ul>
-        </section>        
-        <!-- Footer -->
-        <footer>
-            <div class="row">
-                <div class="logo">
-                    <a href="index.html"><h1>SNEAK<span>PEAK</span></h1></a>
-                </div>
-                <ul class="nav">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="#mens">Men</a></li>
-                    <li><a href="#Womens">Women</a></li>
-                    <li><a href="collection.html">Collection</a></li>
-                    <li><a href="contactus.html">Contact us</a></li>
-                </ul>
-                <ul class="social-links">
-                    <li><i class="fab fa-facebook-f"></i></li>
-                    <li><i class="fab fa-instagram"></i></li>
-                    <li><i class="fab fa-twitter"></i></li>
-                </ul>
-            </div>
-            <hr />
-            <div class="search-input">
-                <input type="text" placeholder="Search"/>
-                <i class="fas fa-search"></i>
-            </div>
-            <hr />
-            <h5>Designed by A.FAHMI &copy; 2024</h5>
-        </footer>
-    </div>
-</body>
-</html>  
+<footer><b>SNEAK<span>PEAK</span></b><p>Run the city. © 2026 SNEAKPEAK — Casablanca</p></footer>
+<div id="toast"></div>
+<script src="app.js"></script></body></html>
