@@ -12,11 +12,11 @@ _Captures of the site running locally._
 
 | Home | Collection |
 | --- | --- |
-| ![Home](docs/screenshots/01-home.png) | ![Collection](docs/screenshots/02-collection.png) |
+| <img src="docs/screenshots/01-home.png" alt="Home" width="430"> | <img src="docs/screenshots/02-collection.png" alt="Collection" width="430"> |
 | **Product** | **Cart** |
-| ![Product](docs/screenshots/03-product.png) | ![Cart](docs/screenshots/04-cart.png) |
+| <img src="docs/screenshots/03-product.png" alt="Product" width="430"> | <img src="docs/screenshots/04-cart.png" alt="Cart" width="430"> |
 | **Contact** | **Mobile** |
-| ![Contact](docs/screenshots/05-contact.png) | ![Mobile](docs/screenshots/06-mobile.png) |
+| <img src="docs/screenshots/05-contact.png" alt="Contact" width="430"> | <img src="docs/screenshots/06-mobile.png" alt="Mobile" width="240"> |
 
 ## Features
 
@@ -48,7 +48,7 @@ Opening `index.html` directly in a browser also works.
 ## Structure
 
 ```text
-SNEAKPEAK-v2/
+SNEAKPEAK/
 ├── index.html        # all views: home, collection, product, cart, contact
 ├── style.css         # electric orange / volt / black identity
 ├── app.js            # catalog, filters, product and cart logic
